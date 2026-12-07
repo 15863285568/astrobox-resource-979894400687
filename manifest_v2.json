@@ -1,0 +1,35 @@
+{
+  "item": {
+    "id": "979894400687",
+    "restype": "watchface",
+    "name": "原神字体包",
+    "description": "适配小米手环10的原神字体替换包，仅适配28和33版本",
+    "preview": [
+      "media/2334433.png",
+      "media/123456.png",
+      "media/手环三屏_压缩.jpg"
+    ],
+    "icon": "media/12345678.png",
+    "cover": "media/2334433.png",
+    "author": [
+      {
+        "name": "Qq-designer",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "0.0.0",
+      "file_name": "downloads/Chaos字体美化v2_双版本陶瓷优化.face",
+      "versionCode": 0
+    },
+    "xmb10nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/Chaos字体美化v2_双版本陶瓷优化.face",
+      "versionCode": 0
+    }
+  },
+  "ext": {}
+}
